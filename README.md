@@ -39,6 +39,12 @@ This repository keeps the ideas that worked and drops the engine:
 Where an engine would clearly have helped, that gap is recorded rather than
 patched over, so that any future tooling has to show it is needed first.
 
+Planar's output is a spec bundle: the specs and their acceptance checks. The
+bundle is the contract with Centurion, a separate harness substrate. Centurion's
+own skills author a loop from the bundle and run it
+([direction](https://github.com/locumipsum/centurion/blob/main/docs/direction.md#loop-authoring-skills-and-agent)). Whether Planar keeps its
+own local loop shapes for its own process is an open question.
+
 Discovery and operator change requests can be coordinated with
 `/planar:amend`. It records the evidence and impact, routes changes through
 existing draft, check and review procedures, and tracks downstream work and
@@ -67,7 +73,9 @@ The installable plugin lives in [`plugins/planar/`](plugins/planar/). Its
 manifest, skills, agents, profiles and references are scoped to that directory.
 The repository marketplace points to it, and its namespace remains `planar`.
 Other plugins can live alongside it under `plugins/`, each with its own
-manifest name.
+manifest name. The [conductor](plugins/conductor/README.md) starts and follows
+Planar runs in host sessions through planar-impulsor. Planar does not depend
+on it.
 
 ## Installation and status
 

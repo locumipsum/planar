@@ -28,7 +28,10 @@ flowchart TD
 - Claude Code with this repository's marketplace catalog.
 - Planar, installed as its own plugin.
 - planar-impulsor (`impulsor`), a separate tool with its own store, outside this
-  plugin. It launches the host sessions the conductor follows.
+  plugin. It launches the host sessions the conductor follows. impulsor's
+  stated scope is scenario tests of the interactive apps, so launching real
+  Planar runs falls outside it. Whether launching stays in impulsor or moves
+  to Centurion is an open question.
 - herdr panes, where the host sessions run. The conductor assumes one trusted
   local user: any process of that user can type into the panes and run
   `impulsor`.

@@ -4,8 +4,9 @@ Guidance for coding agents working in this repository.
 
 ## What this repository is
 
-Planar is a Claude Code plugin for long-running, spec-driven agent work. It is
-made of skills, agents and Markdown specs. It has no engine binary, no
+Planar is a plugin for Claude Code and Codex for long-running, spec-driven
+agent work. It is made of skills, agents and Markdown specs. This repository
+also holds the conductor plugin (`plugins/conductor/`). It has no engine binary, no
 database and no compiled workspace format.
 
 The earlier Planar, a command-line tool backed by SQLite, is archived
@@ -18,7 +19,7 @@ binaries, migrations or Lua compile step into this repository.
 - `plugins/planar/` is the installable Planar plugin root. Keep its manifests,
   skills, agents, references, profiles, workflows and examples inside it.
 - `.claude-plugin/marketplace.json` at the repository root is the marketplace
-  catalog; its Planar entry points to `./plugins/planar`.
+  catalog; its entries point to `./plugins/planar` and `./plugins/conductor`.
 - Repository guidance, the README, licence and `docs/` stay at the repository
   root. Give additional plugins their own directories under `plugins/` and
   manifest namespaces.
@@ -27,7 +28,11 @@ binaries, migrations or Lua compile step into this repository.
 
 - Keep it engine-free. If a task seems to need an engine, a database or a
   compiled format, record the gap and the evidence for it instead of building
-  one.
+  one. Planar's job ends at the spec bundle (the specs and their
+  acceptance checks), which is the contract with Centurion, a separate harness
+  substrate ([direction](https://github.com/locumipsum/centurion/blob/main/docs/direction.md#loop-authoring-skills-and-agent)).
+  Centurion's own skills author the loop from the bundle and run it. Do not add
+  a runner or loop authoring here.
 - Markdown specs are the source of truth. Skills and agents should cite the
   spec sections they implement.
 - The plugin keeps each project's specs and task records under

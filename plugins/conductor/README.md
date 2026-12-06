@@ -16,7 +16,7 @@ already accepts.
 ```mermaid
 flowchart TD
   Op[Operator] -->|/conductor:start, status, stop| C[conductor]
-  C -->|impulsor commands| I[planar-impulsor]
+  C -->|impulsor commands| I[impulsor]
   I -->|host session| R["/planar:run"]
   R -->|writes| P[(Planar project files)]
   C -->|reads| P
@@ -27,7 +27,7 @@ flowchart TD
 
 - Claude Code with this repository's marketplace catalog.
 - Planar, installed as its own plugin.
-- planar-impulsor (`impulsor`), a separate tool with its own store, outside this
+- impulsor, a separate tool with its own store, outside this
   plugin. It launches the host sessions the conductor follows. impulsor's
   stated scope is scenario tests of the interactive apps, so launching real
   Planar runs falls outside it. Whether launching stays in impulsor or moves

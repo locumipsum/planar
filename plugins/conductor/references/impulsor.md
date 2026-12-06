@@ -1,6 +1,6 @@
-# planar-impulsor, as the conductor uses it
+# impulsor, as the conductor uses it
 
-The single definition of how the conductor calls planar-impulsor (the command
+The single definition of how the conductor calls impulsor (the command
 `impulsor`, formerly herdr-prompter): its version, its outcomes, the
 capabilities the conductor needs from it, the commands it uses and where
 Planar's plugin is found. Implements PRD-R9, TS-5 (TS-5.1, TS-5.2, TS-5.5,

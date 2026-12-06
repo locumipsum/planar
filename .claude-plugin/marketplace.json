@@ -13,7 +13,7 @@
     {
       "name": "conductor",
       "source": "./plugins/conductor",
-      "description": "Orchestrator of orchestrators for Planar: starts, follows and answers for Planar runs in host sessions through planar-impulsor, with no engine."
+      "description": "Orchestrator of orchestrators for Planar: starts, follows and answers for Planar runs in host sessions through impulsor, with no engine."
     }
   ]
 }

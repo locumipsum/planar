@@ -1,7 +1,7 @@
 {
   "name": "conductor",
   "version": "0.1.0",
-  "description": "Starts, follows and answers for Planar runs in host sessions through planar-impulsor: skills, agents and Markdown, with no engine.",
+  "description": "Starts, follows and answers for Planar runs in host sessions through impulsor: skills, agents and Markdown, with no engine.",
   "author": {
     "name": "rdrsss"
   },

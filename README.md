@@ -74,7 +74,7 @@ manifest, skills, agents, profiles and references are scoped to that directory.
 The repository marketplace points to it, and its namespace remains `planar`.
 Other plugins can live alongside it under `plugins/`, each with its own
 manifest name. The [conductor](plugins/conductor/README.md) starts and follows
-Planar runs in host sessions through planar-impulsor. Planar does not depend
+Planar runs in host sessions through impulsor. Planar does not depend
 on it.
 
 ## Installation and status
